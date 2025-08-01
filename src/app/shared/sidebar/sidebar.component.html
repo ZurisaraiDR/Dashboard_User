@@ -1,0 +1,18 @@
+<aside class="sidebar" [class.sidebar-open]="sidebarService.isOpen()">
+
+
+  <app-sidebar-header />
+
+  <!-- Contenido del sidebar (opciones) -->
+
+  <div class="sidebar__content">
+    <div class="menu__options">
+      <app-sidebar-menu />
+    </div>
+  </div>
+
+  <app-sidebar-footer />
+
+</aside>
+
+<div class="sidebar__overlay" [class.active]="sidebarService.isOpen()" (click)="sidebarService.close()"></div>

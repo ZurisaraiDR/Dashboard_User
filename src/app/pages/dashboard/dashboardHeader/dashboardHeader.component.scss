@@ -1,0 +1,104 @@
+@import "../../../../styles/config.scss";
+
+.dashboar__header {
+  display: flex;
+}
+
+.header__content {
+  width: min(1300px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.header__up {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-menu {
+  background: $primary-dark;
+  color: $white-color;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: $primary-medium;
+  }
+}
+
+#menu-icon {
+  &.rotated {
+    transform: rotate(90deg);
+  }
+}
+
+.header__title {
+  color: $primary-color;
+}
+
+.header__data {
+  display: flex;
+  padding-left: 40px;
+  gap: 0.8rem;
+}
+
+.data__container {
+  color: #6b7280;
+  font-size: 0.875rem;
+  display: flex;
+  flex-direction: row;
+  gap: 0.2rem;
+}
+
+.icon {
+  color: #6b7280;
+}
+
+.header__subtitle {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+@media (width > 700px) {
+  .header__content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .hour {
+    background-color: $primary-color;
+    color: $white-color;
+    border-radius: 8px;
+    padding: 0.8rem;
+  }
+
+  .icon {
+    color: $white-color;
+  }
+
+  .date {
+    background-color: transparent;
+    color: $secondary-light;
+    border: 1px solid $secondary-light;
+    border-radius: 8px;
+    padding: 0.8rem;
+  }
+
+  .icon-date {
+    color: $secondary-light;
+  }
+}
+
+@media (width>800px) {
+  .btn-menu {
+    display: none;
+  }
+}

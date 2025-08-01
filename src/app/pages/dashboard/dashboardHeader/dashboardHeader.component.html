@@ -1,0 +1,26 @@
+<section class="dashboar__header">
+  <div class="header__content">
+    <div class="header__up">
+      <div class="btn-menu" (click)="toggleSidebar()">
+        <i class="pi pi-bars" id="menu-icon" [class.rotated]="sidebarService.isOpen()"></i>
+      </div>
+
+      <div class="header__info">
+        <h1 class="header__title">Dashboard</h1>
+        <span class="header__subtitle">Revisa el estatus de tu Horli <i class="pi pi-sparkles"></i></span>
+      </div>
+    </div>
+
+    <div class="header__data">
+      <div class="data__container date">
+        <i class="pi pi-calendar icon-date"></i>
+        <span class="data__content">{{formated}}</span>
+      </div>
+      <div class="data__container hour">
+        <i class="pi pi-clock icon"></i>
+        <span class="data__content">{{currentTime}}</span>
+      </div>
+    </div>
+    
+  </div>
+</section>

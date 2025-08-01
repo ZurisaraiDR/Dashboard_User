@@ -1,0 +1,33 @@
+@import "../../../../styles/config.scss";
+
+.chart__container {
+  border-radius: 12px;
+  border: 1.5px solid #ccced2;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.chart__header {
+  color: #1f2937;
+}
+
+.chart__wrapper {
+  position: relative;
+  width: 100%;
+//   min-height: 250px;
+
+  ::ng-deep canvas {
+    width: 100% !important;
+    max-width: 100%;
+    height: 280px!important;
+  }
+}
+
+@media(width > 800px){
+
+}

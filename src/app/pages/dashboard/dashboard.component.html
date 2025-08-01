@@ -1,0 +1,14 @@
+<div
+  [class.active]="sidebarService.isOpen()"
+  (click)="sidebarService.close()">
+</div>
+
+<div
+  [class.sidebar-open]="sidebarService.isOpen()"
+  class="dashboard__container">
+  <div class="header_dashboard"><app-dashboard-header /></div>
+  <div class="card_dashboard"><app-stats-cards /></div>
+  <div class="horli_dashboard"><app-horli-preview /></div>
+  <div class="chart_dashboard"><app-analytics-chart /></div>
+  <div class="subscription_dashboard"><app-subscription-card /></div>
+</div>

@@ -1,0 +1,31 @@
+<div class="horli__container">
+  <div class="horli__content">
+    <div class="horli__header">
+      <h2 class="header__title">Mi Horli</h2>
+
+      <div class="card flex justify-content-center">
+        <p-button (onClick)="menu.toggle($event)" icon="pi pi-chevron-down" />
+        <p-tieredMenu #menu [model]="items" [popup]="true" />
+      </div>
+    </div>
+
+
+    <!-- Contenedor de la horli, como que la preview -->
+    <div class="horli__main">
+
+      <!-- sí, si se tiene el documento pues no se, pero se pondría aqui  -->
+      @if (hasDocument) {
+      <div class="document-view">
+        <!-- Aqui sí, si hay horli  -->
+         <h2>HOLA SOY LA HOJA HORLI</h2>
+      </div>
+      }@else {
+        <!-- sí, no hay documento se muestra la animación de las hojitas -->
+      <div class="animation">
+        <h2 class="animation-text">Ups... </h2>
+        <canvas id="dotlottie-canvas"></canvas>
+      </div>
+      }
+    </div>
+  </div>
+</div>

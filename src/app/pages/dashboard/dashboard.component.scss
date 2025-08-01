@@ -1,0 +1,53 @@
+.dashboard__container {
+  background: #f8fafc;
+  padding: 1rem 1rem 0 1rem;
+  min-height: 100vh;
+  display: grid;
+  max-width: 1440px;
+  gap: 16px;
+  grid-template-columns: repeat(1, auto);
+}
+
+@media (width > 1023px) {
+  .dashboard__container {
+    max-width: 1440px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(7, auto);
+  }
+
+  .header_dashboard {
+    grid-column: span 4 / span 4;
+  }
+
+  .card_dashboard {
+    grid-column: span 4 / span 4;
+    grid-row-start: 2;
+  }
+
+  .horli_dashboard {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+    grid-row-start: 3;
+  }
+
+  .chart_dashboard {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 3;
+  }
+  
+  .subscription_dashboard{
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 5;
+  }
+
+  // .fact_dashboard{
+  //   grid-column: span 2 / span 2;
+  //   grid-row: span 2 / span 2;
+  //   grid-row-start: 7;
+  // }
+
+}

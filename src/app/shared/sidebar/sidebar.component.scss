@@ -1,0 +1,97 @@
+@use "../../../styles/config.scss" as *;
+
+.sidebar {
+  background: linear-gradient(
+    180deg,
+    $primary-dark 0%,
+    $primary-medium 50%,
+    $primary-light 100%
+  );
+  height: 100vh;
+  transition: width 0.3s ease;
+  color: $white-color;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  width: 270px;
+  display: none;
+}
+
+.sidebar__content {
+  flex: 1;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #ffffff1a;
+    border-radius: 2px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #ffffff4d;
+    border-radius: 2px;
+
+    &:hover {
+      background: #ffffff80;
+    }
+  }
+}
+
+// Overlay para móvil
+.sidebar__overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #00000066;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.sidebar__overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+// Sidebar en móvil
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  // width: 250px;
+  max-width: 80vw;
+  height: 100vh;
+  z-index: 1100;
+  transform: translateX(-100%);
+  transition: transform 0.3s;
+  display: block;
+
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  width: 270px;
+}
+
+.sidebar.sidebar-open {
+  transform: translateX(0);
+}
+
+@media (width > 900px) {
+  .sidebar {
+    position: static;
+    transform: none;
+    z-index: auto;
+    display: block;
+
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    width: 270px;
+  }
+  .sidebar__overlay {
+    display: none;
+  }
+}

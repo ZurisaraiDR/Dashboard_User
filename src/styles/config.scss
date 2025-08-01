@@ -1,0 +1,53 @@
+//* Variable
+$primary-color: #2b2f76;
+$secondary-color: #e3e7f5;
+$tertiary-color: #3c408f;
+$white-color: #ffffff;
+$black-color: #000000;
+$gray-color: #626262;
+$secondary-light:#6366f1;
+$primary-dark: #2B2F76;
+$primary-medium: #292d74;
+$primary-light: #24295b;
+$accent-purple: #313279;
+
+
+$green: #10B981;
+$red: #EF4444;
+$yellow: #F59E0B;
+
+
+$font-text: "Roboto";
+
+//* Reset
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-text;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  // font-family: $font-text;
+}
+
+//* Containers
+
+.layout__container{
+  display: flex;
+  height: 100vh;
+  font-family: $font-text;
+}
+
+// .side__container{
+//   width: 100%;
+// }
+
+.main__container{
+  flex-grow: 1;
+  overflow-y: auto;
+  font-family: $font-text;
+}

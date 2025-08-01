@@ -1,0 +1,43 @@
+<div class="suscription__container">
+  <div class="suscription__content">
+    <h2 class="suscription__title">Mi Plan Actual</h2>
+
+    <div class="suscription__main">
+      <div class="main__up">
+        <p class="subtitle__up">Plan</p>
+        <div class="subtitle__span">
+          <span class="span">Mensual</span>
+        </div>
+      </div>
+
+      <div class="main__data">
+        <div class="data__expiration">
+          <p class="expiration__title">Fecha de Vencimiento:</p>
+          <span class="expiration__date">15 de Julio, 2025</span>
+        </div>
+        <div class="data__renewal">
+          <p class="renewal__title">Fecha de Renovación:</p>
+          <span class="renewal__date">16 de Julio, 2025</span>
+        </div>
+      </div>
+
+
+      <div class="card flex justify-content-center gap-2 btn__container">
+        <p-confirmDialog styleClass="confirm__dialog" />
+        <!-- <p-button
+          (onClick)="confirm1($event)"
+          label="Cambiar Plan"
+          [outlined]="true"
+          styleClass="change__plan"
+        /> -->
+        <p-button
+          (onClick)="confirm2($event)"
+          label="Cancelar suscripción"
+          severity="danger"
+          [outlined]="true"
+          styleClass="cancel__plan"
+        />
+      </div>
+    </div>
+  </div>
+</div>

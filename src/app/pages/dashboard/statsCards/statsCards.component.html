@@ -1,0 +1,24 @@
+<section class="statsCard__container">
+  <div class="statsCard__content">
+    <div
+      class="card-item"
+      [ngClass]="stat.type"
+      *ngFor="let stat of stats"
+    >
+      <div class="card__content">
+        <div>
+          <h1 class="card__value">{{ stat.value }}</h1>
+          <span class="card__label">{{ stat.label }}</span>
+        </div>
+        <div class="card__icon">
+          <i [class]="stat.icon"></i>
+        </div>
+      </div>
+      <div class="card__status">
+        <span class="status__text" [ngClass]="stat.statusType">
+          <i [class]="stat.statusIcon"></i> {{ stat.statusText }}
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
